@@ -1,0 +1,8 @@
+#!/bin/bash
+length=5
+width=10
+
+area=$((length * width))
+
+echo "The area of the rectangle is: $area"
+echo "The perimeter of the rectangle is: $((2 * (length + width)))"
